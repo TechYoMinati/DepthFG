@@ -44,8 +44,8 @@ Our initial spark for planning this upcoming project came from **LSFG** (Lossles
 
 Even while **DepthFG** is in the upcoming queue, our community is active right now around **XenonAOT** and **V-Native**. We welcome people with **strong technical thinking** who know how to **use AI tools effectively** to research, prototype, and grow with us.
 
-* **Discord Server:** [Link Given Here Soon]()
-* **Telegram Group:** [Link Given Here Soon]()
+* **Discord Server:** [Link Given Soon Here]()
+* **Telegram Group:** [Link Given Soon Here]()
 * **Active Focus Now:** **[XenonAOT](https://github.com/TechYoMinati/XenonAOT)** (Step 1) & **[V-Native](https://github.com/TechYoMinati/V-Native)** (Step 2)
 * **YouTube / Devlogs:** Follow **TechYoMinati** for research updates and breakdowns.
 
